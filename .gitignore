@@ -1,0 +1,30 @@
+# Environments
+.env
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Data
+data/
+!data/.keep
+*.json
+!group_project/evaluation/golden_dataset.json
+*.db
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
